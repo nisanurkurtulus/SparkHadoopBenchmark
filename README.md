@@ -33,4 +33,3 @@ Deneyler Google Colab üzerinde local modda ve alt örneklemlerle yürütüldü�
 Nisanur Kurtuluş
 ```[cite: 2, 3, 4, 5, 6, 12, 13, 14]
 
-Bunu kaydedip **"tamam"** dersen, ikinci proje olan **Otonom Robotlar İçin Yol Segmentasyonu Tabanlı Karar Destek Sistemi** için yükleme ve açıklama adımlarına geçelim[cite: 16].
