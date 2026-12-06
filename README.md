@@ -29,7 +29,6 @@ Deneyler Google Colab üzerinde local modda ve alt örneklemlerle yürütüldü�
 ## Rapor Dosyası
 - Tam metin ve tüm grafikler için: [SPARKHADOOPCOMPARE.pdf](SPARKHADOOPCOMPARE.pdf)
 
----
-Nisanur Kurtuluş
-```[cite: 2, 3, 4, 5, 6, 12, 13, 14]
+## Author
 
+Nisanur Kurtuluş
